@@ -323,8 +323,7 @@ h2[tabindex="-1"]:focus-visible {
   font-size: 0.8125rem;
   color: var(--text-muted);
   font-family: var(--font-mono);
-  margin-top: 1rem;
-  margin-bottom: 1rem;
+  margin-top: 1.25rem;
   flex-wrap: wrap;
 }
 .article-title {
@@ -334,15 +333,6 @@ h2[tabindex="-1"]:focus-visible {
   line-height: 1.05;
   color: var(--text);
   text-wrap: balance;
-}
-.article-deck {
-  margin-top: 1.25rem;
-  font-size: clamp(1.125rem, 1.8vw, 1.3125rem);
-  color: var(--text-muted);
-  line-height: 1.55;
-  max-width: 56ch;
-  border-left: 4px solid var(--purple);
-  padding-left: 1rem;
 }
 .eyebrow { margin-bottom: 1rem; }
 .eyebrow a {
@@ -437,37 +427,6 @@ h2[tabindex="-1"]:focus-visible {
   font-family: var(--font-mono);
 }
 .article-body .callout p { color: var(--text); }
-
-/* TOC */
-.article-toc {
-  max-width: var(--measure);
-  margin: 0 auto 2.5rem;
-  padding: 0 2rem;
-}
-.article-toc-inner {
-  border: var(--border);
-  box-shadow: var(--shadow);
-  padding: 1.25rem 1.5rem;
-  background: var(--surface);
-}
-.article-toc-label {
-  font-size: 0.6875rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  margin-bottom: 0.75rem;
-}
-.article-toc ol { list-style: none; }
-.article-toc li { margin-top: 0.4rem; }
-.article-toc li:first-child { margin-top: 0; }
-.article-toc a {
-  font-size: 0.9375rem;
-  color: var(--purple);
-  text-decoration: none;
-}
-.article-toc a:hover { background: var(--purple-light); text-decoration: none; }
 
 /* Article footer */
 .article-footer {
@@ -794,7 +753,7 @@ h2[tabindex="-1"]:focus-visible {
   .page-header { padding: 2.5rem 0 1.5rem; }
   .page-header-grid { gap: 0 1.25rem; }
   .featured-post { padding: 1.5rem; }
-  .article-header, .article-body, .article-footer, .article-toc { padding: 0 1.25rem; }
+  .article-header, .article-body, .article-footer { padding: 0 1.25rem; }
   .site-footer { padding: 1.25rem; }
   .site-footer-inner { flex-direction: column; align-items: flex-start; }
   .site-footer-top { flex-direction: column; align-items: flex-start; }
